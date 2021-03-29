@@ -3,17 +3,27 @@
     - Name: String
     - Amount: String
     - Expiry: Date?
+    - Owner: User
+    - Members: List\<User>
 - ShoppingList
   - ShoppingListEntry
     - Name: String
     - Amount: String
     - Done: Boolean
+  - Owner: User
+  - Members: List\<User>
+- Budget
+  - Expenditures: List\<Expenditure>
+  - Incomes: List\<Income>
+  - Owner: User
+  - Members: List\<User>
 - Expenditure
   - Amount: Double
   - Name: String
+  - Date: Date?
 - Income
   - Amount: Double
   - Name: String
-- Account
-  - Id: Int/String
+  - Date: Date?
+- User
   - Name: String
