@@ -1,0 +1,19 @@
+- Supply
+  - SupplyEntry
+    - Name: String
+    - Amount: String
+    - Expiry: Date?
+- ShoppingList
+  - ShoppingListEntry
+    - Name: String
+    - Amount: String
+    - Done: Boolean
+- Expenditure
+  - Amount: Double
+  - Name: String
+- Income
+  - Amount: Double
+  - Name: String
+- Account
+  - Id: Int/String
+  - Name: String
