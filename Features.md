@@ -24,3 +24,4 @@
 ## Nice to have
 - Mindesthaltbarkeitsdatum scannen mit OCR
 - per Barcode Produkte speichern
+- Wenn Einkaufliste Eintrag abgehakt, dann direkt in Vorrat verschieben
