@@ -3,8 +3,8 @@
     - Name: String
     - Amount: String
     - Expiry: Date?
-    - Owner: User
-    - Members: List\<User>
+  - Owner: User
+  - Members: List\<User>
 - ShoppingList
   - ShoppingListEntry
     - Name: String
